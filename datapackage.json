@@ -291,8 +291,9 @@
             "y": "no2_mean",
             "text": "label",
             "fontSize": 11,
-            "textAnchor": "end",
-            "dx": -6
+            "textAnchor": "middle",
+            "dx": 0,
+            "dy": -14
           },
           {
             "type": "text",
@@ -308,7 +309,7 @@
             "text": "label",
             "fontSize": 11,
             "textAnchor": "end",
-            "dy": -10
+            "dy": 18
           }
         ]
       }
