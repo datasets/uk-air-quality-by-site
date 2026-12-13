@@ -1,0 +1,273 @@
+site_code,site_name,location_type,zone,agglomeration,local_authority,latitude,longitude,first_year,last_year
+A3,London A3 Roadside,Urban Traffic,Greater London,Greater London Urban Area,Kingston upon Thames,51.37348,-0.29185,2005,2007
+ABD,Aberdeen,Urban Background,North East Scotland,,Aberdeen City,57.15736,-2.09428,2005,2021
+ABD7,Aberdeen Union Street Roadside,Urban Traffic,North East Scotland,,Aberdeen City,57.14456,-2.10647,2008,2024
+ABD8,Aberdeen Wellington Road,Urban Traffic,North East Scotland,,Aberdeen City,57.13389,-2.0942,2016,2025
+ABD9,Aberdeen Erroll Park,Urban Background,North East Scotland,,Aberdeen City,57.1574,-2.09477,2021,2025
+ACTH,Auchencorth Moss,Rural Background,Central Scotland,,Midlothian,55.79216,-3.2429,2006,2025
+AGRN,Birmingham Acocks Green,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.43716,-1.83,2011,2021
+AH,Aston Hill,Rural Background,North Wales,,Powys,52.50385,-3.03418,2005,2025
+ARM6,Armagh Roadside,Urban Traffic,Northern Ireland,,"Armagh, Banbridge and Craigavon",54.35373,-6.65456,2009,2025
+AYLA,Aylesbury A4157,Urban Traffic,South East,,Aylesbury Vale,51.82216,-0.79388,2025,2025
+BAAR,Ballymena Antrim Road,Urban Traffic,Northern Ireland,,Mid and East Antrim,54.85149,-6.27496,2017,2025
+BALM,Ballymena Ballykeel,Urban Background,Northern Ireland,,Mid and East Antrim,54.8616,-6.25087,2016,2025
+BAQF,Birmingham University,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.45552,-1.92894,2025,2025
+BAR3,Barnsley Gawber,Urban Background,Yorkshire & Humberside,,Barnsley,53.56292,-1.51044,2005,2025
+BATH,Bath Roadside,Urban Traffic,South West,,Bath and North East Somerset,51.39113,-2.35416,2005,2019
+BBRD,Birkenhead Borough Road,Urban Traffic,North West & Merseyside,Birkenhead Urban Area,Wirral,53.38862,-3.02494,2016,2025
+BDMA,Bradford Mayo Avenue,Urban Traffic,Yorkshire & Humberside,West Yorkshire Urban Area,Bradford,53.77124,-1.75977,2015,2025
+BDMP,Borehamwood Meadow Park,Urban Background,Eastern,,Hertsmere,51.66123,-0.27055,2017,2025
+BEL1,Belfast Stockman's Lane,Urban Traffic,Northern Ireland,Belfast Metropolitan Urban Area,Belfast,54.57259,-5.97494,2014,2025
+BEL2,Belfast Centre,Urban Background,Northern Ireland,Belfast Metropolitan Urban Area,Belfast,54.59965,-5.92883,2005,2025
+BEL4,Belfast Clara St,Suburban Background,Northern Ireland,Belfast Metropolitan Urban Area,Belfast,54.59126,-5.89546,2005,2007
+BEX,London Bexley,Suburban Background,Greater London,Greater London Urban Area,Bexley,51.46603,0.18481,2005,2025
+BHA4,Bath A4 Roadside,Urban Traffic,South West,,Bath and North East Somerset,51.39092,-2.35503,2019,2025
+BIHG,Birmingham Hall Green,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.43755,-1.83096,2024,2025
+BIL,Billingham,Urban Industrial,North East,Teesside Urban Area,Stockton-on-Tees,54.60537,-1.27504,2005,2024
+BIR1,Birmingham Tyburn,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.51172,-1.83058,2005,2017
+BIRM,Birmingham Centre,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.47972,-1.90808,2005,2009
+BIRR,Birmingham A4540 Roadside,Urban Traffic,West Midlands,West Midlands Urban Area,Birmingham,52.47614,-1.87498,2016,2025
+BIRT,Birmingham Tyburn Roadside,Urban Traffic,West Midlands,West Midlands Urban Area,Birmingham,52.51219,-1.83086,2009,2016
+BLAP,Blackburn Audley Park,Urban Background,North West & Merseyside,,Blackburn with Darwen,53.74673,-2.46787,2023,2025
+BLAR,Blackburn Accrington Road,Urban Traffic,North West & Merseyside,,Blackburn with Darwen,53.74776,-2.45268,2014,2025
+BLC2,Blackpool Marton,Urban Background,North West & Merseyside,Blackpool Urban Area,Blackpool,53.80489,-3.00718,2005,2025
+BLCB,Blackburn Darwen Roadside,Urban Traffic,North West & Merseyside,,Blackburn with Darwen,53.7155,-2.48382,2009,2014
+BLWD,Blackpool Whitegate Drive,Urban Traffic,North West & Merseyside,Blackpool Urban Area,Blackpool,53.81098,-3.03323,2024,2025
+BMLD,Birmingham Ladywood,Urban Background,West Midlands,West Midlands Urban Area,Birmingham,52.48135,-1.91824,2018,2025
+BOLD,Oldbury Birmingham Road,Urban Traffic,West Midlands,West Midlands Urban Area,Sandwell,52.50244,-2.0035,2014,2025
+BOLT,Bolton,Urban Background,North West & Merseyside,Greater Manchester Urban Area,Bolton,53.57232,-2.43958,2005,2008
+BORN,Bournemouth,Urban Background,South West,Bournemouth Urban Area,Bournemouth,50.73957,-1.82674,2005,2025
+BOT,Bottesford,Rural Background,East Midlands,,Melton,52.93028,-0.81472,2005,2016
+BOTR,Burton-on-Trent Horninglow,Urban Background,West Midlands,,East Staffordshire,52.82105,-1.63572,2018,2025
+BPLE,Barnstaple A39,Urban Traffic,South West,,North Devon,51.07479,-4.04192,2013,2025
+BR11,Bristol Temple Way,Urban Traffic,South West,Bristol Urban Area,"Bristol, City of",51.45797,-2.58398,2017,2025
+BRAD,Bradford Centre,Urban Background,Yorkshire & Humberside,West Yorkshire Urban Area,Bradford,53.79339,-1.74869,2005,2007
+BRAS,Bradford Shipley Airedale Road,Urban Traffic,Yorkshire & Humberside,West Yorkshire Urban Area,Bradford,53.79517,-1.74374,2024,2025
+BREN,London Brent,Urban Background,Greater London,Greater London Urban Area,Brent,51.58977,-0.27622,2005,2007
+BRIS,Bristol Centre,Urban Background,South West,Bristol Urban Area,"Bristol, City of",51.45718,-2.58562,2005,2005
+BRIT,Brighton Roadside,Urban Traffic,South East,Brighton/Worthing/Littlehampton,Brighton and Hove,50.82354,-0.13728,2005,2010
+BRN,Brentford Roadside,Urban Traffic,Greater London,Greater London Urban Area,Hounslow,51.48945,-0.31012,2005,2007
+BRS2,Bristol Old Market,Urban Traffic,South West,Bristol Urban Area,"Bristol, City of",51.45603,-2.58352,2005,2012
+BRS8,Bristol St Paul's,Urban Background,South West,Bristol Urban Area,"Bristol, City of",51.46284,-2.58448,2006,2025
+BRSP,Bristol Patchway,Urban Background,South West,Bristol Urban Area,South Gloucestershire,51.52967,-2.58642,2025,2025
+BRT3,Brighton Preston Park,Urban Background,South East,Brighton/Worthing/Littlehampton,Brighton and Hove,50.84084,-0.14757,2005,2025
+BURW,Bury Whitefield Roadside,Urban Traffic,North West & Merseyside,Greater Manchester Urban Area,Bury,53.55903,-2.29377,2015,2025
+BURY,Bury Roadside,Urban Traffic,North West & Merseyside,Greater Manchester Urban Area,Bury,53.53911,-2.28961,2005,2012
+BUSH,Bush Estate,Rural Background,Central Scotland,,Midlothian,55.86228,-3.20578,2005,2025
+BY2,London Bromley,Urban Traffic,Greater London,Greater London Urban Area,Bromley,51.40555,0.01887,2005,2007
+CA1,Camden Kerbside,Urban Traffic,Greater London,Greater London Urban Area,Camden,51.54423,-0.17523,2005,2025
+CAE6,Hafod-yr-ynys Roadside,Urban Traffic,South Wales,,Caerphilly,51.68058,-3.13351,2014,2023
+CAEB,Hafod-yr-ynys Hill Roadside,Urban Traffic,South Wales,,Caerphilly,51.68049,-3.13352,2023,2025
+CAM,Cambridge Roadside,Urban Traffic,Eastern,,Cambridge,52.20237,0.12446,2005,2025
+CAMK,Cambridge King's Hedges,Urban Background,Eastern,,Cambridge,52.23014,0.13919,2025,2025
+CANK,Cannock A5190 Roadside,Urban Traffic,West Midlands,,Cannock Chase,52.6873,-1.98082,2016,2025
+CANT,Canterbury,Urban Background,South East,,Canterbury,51.27399,1.09806,2005,2024
+CARD,Cardiff Centre,Urban Background,South Wales,Cardiff Urban Area,Cardiff,51.48178,-3.17625,2005,2025
+CARL,Carlisle Roadside,Urban Traffic,North West & Merseyside,,Carlisle,54.89483,-2.94531,2008,2021
+CARM,Carlisle Morton A595,Urban Traffic,North West & Merseyside,,Carlisle,54.88582,-2.96496,2021,2025
+CHAT,Chatham Roadside,Urban Traffic,South East,,Medway,51.37426,0.54797,2010,2025
+CHBO,Chilbolton Observatory,Rural Background,South East,,Test Valley,51.14962,-1.43823,2016,2025
+CHBR,Christchurch Barrack Road,Urban Traffic,South West,Bournemouth Urban Area,Christchurch,50.73545,-1.78089,2016,2025
+CHGR,Cheltenham A40 Gloucester Road,Urban Traffic,South West,,Cheltenham,51.89659,-2.11375,2025,2025
+CHLG,Chesterfield Loundsley Green,Urban Background,East Midlands,,Chesterfield,53.24413,-1.45495,2015,2025
+CHP,Chepstow A48,Urban Traffic,South Wales,,Monmouthshire,51.63809,-2.67873,2008,2025
+CHS6,Chesterfield,Urban Background,East Midlands,,Chesterfield,53.23058,-1.43361,2008,2014
+CHS7,Chesterfield Roadside,Urban Traffic,East Midlands,,Chesterfield,53.23175,-1.45693,2008,2025
+CLL2,London Bloomsbury,Urban Background,Greater London,Greater London Urban Area,Camden,51.52229,-0.12589,2005,2025
+CNPR,Cardiff Newport Road,Urban Traffic,South Wales,Cardiff Urban Area,Cardiff,51.49096,-3.1523,2018,2025
+COAL,Coventry Allesley,Urban Background,West Midlands,Coventry/Bedworth,Coventry,52.41163,-1.56019,2014,2025
+COBR,Coventry Binley Road,Urban Traffic,West Midlands,Coventry/Bedworth,Coventry,52.40771,-1.49008,2017,2025
+COPP,Crewe Coppenhall,Urban Background,North West & Merseyside,,Cheshire East,53.11594,-2.45349,2019,2025
+COV3,Coventry Memorial Park,Urban Background,West Midlands,Coventry/Bedworth,Coventry,52.3944,-1.51961,2005,2014
+CRD2,London Cromwell Road 2,Urban Traffic,Greater London,Greater London Urban Area,Kensington and Chelsea,51.49548,-0.17871,2005,2012
+CW,Shaw Crompton Way,Urban Traffic,North West & Merseyside,Greater Manchester Urban Area,Oldham,53.57923,-2.09384,2014,2025
+CWMB,Cwmbran,Urban Background,South Wales,,Torfaen,51.6538,-3.00695,2005,2020
+CWMC,Cwmbran Crownbridge,Urban Background,South Wales,,Torfaen,51.65382,-3.00637,2020,2025
+DCC1,Dundee Mains Loan,Urban Background,North East Scotland,,Dundee City,56.47543,-2.95986,2017,2025
+DCST,Doncaster A630 Cleveland Street,Urban Traffic,Yorkshire & Humberside,,Doncaster,53.51838,-1.13806,2015,2025
+DERR,Derry Rosemount,Urban Background,Northern Ireland,,Derry and Strabane,55.00282,-7.33118,2016,2025
+DERY,Derry,Urban Background,Northern Ireland,,Derry and Strabane,55.00122,-7.32912,2005,2016
+DESA,Derby St Alkmund's Way,Urban Traffic,East Midlands,,Derby,52.92298,-1.46951,2017,2025
+DESB,Derby Stockbrook Park,Urban Background,East Midlands,,Derby,52.91606,-1.49217,2023,2025
+DUMB,Dumbarton Roadside,Urban Traffic,Central Scotland,,West Dunbartonshire,55.9432,-4.55973,2010,2025
+DUMF,Dumfries,Urban Traffic,Scottish Borders,,Dumfries and Galloway,55.07003,-3.61423,2005,2025
+DYAG,Dewsbury Ashworth Grange,Urban Background,Yorkshire & Humberside,West Yorkshire Urban Area,Kirklees,53.6931,-1.63711,2018,2025
+EA8,Ealing Horn Lane,Urban Traffic,Greater London,Greater London Urban Area,Ealing,51.51895,-0.26562,2014,2025
+EAGL,Stockton-on-Tees Eaglescliffe,Urban Traffic,North East,,Stockton-on-Tees,54.51667,-1.35855,2008,2025
+EB,Eastbourne,Urban Background,South East,,Eastbourne,50.80578,0.27161,2009,2025
+ECCL,Salford Eccles,Urban Background,North West & Merseyside,Greater Manchester Urban Area,Salford,53.48481,-2.33414,2005,2025
+ED3,Edinburgh St Leonards,Urban Background,Central Scotland,Edinburgh Urban Area,"Edinburgh, City of",55.94559,-3.18219,2005,2025
+EDNS,Edinburgh Nicolson Street,Urban Traffic,Central Scotland,Edinburgh Urban Area,"Edinburgh, City of",55.94476,-3.18399,2017,2025
+ESK,Eskdalemuir,Rural Background,Scottish Borders,,Dumfries and Galloway,55.31531,-3.20611,2005,2025
+EX,Exeter Roadside,Urban Traffic,South West,,Exeter,50.72508,-3.53246,2005,2025
+FARC,Farnborough Cherrywood,Urban Background,South East,,Rushmoor,51.30758,-0.76498,2025,2025
+FW,Fort William,Suburban Background,Highland,,Highland,56.82266,-5.1011,2006,2025
+GDF,Great Dun Fell,Rural Background,North West & Merseyside,,Eden,54.68423,-2.4508,2005,2016
+GGWR,Glasgow Great Western Road,Urban Traffic,Central Scotland,Glasgow Urban Area,Glasgow City,55.87204,-4.27094,2014,2025
+GHSR,Glasgow High Street,Urban Traffic,Central Scotland,Glasgow Urban Area,Glasgow City,55.86094,-4.23821,2015,2025
+GKA8,Greenock A8 Roadside,Urban Traffic,Central Scotland,,Inverclyde,55.94408,-4.73442,2016,2025
+GLA,Glasgow City Chambers,Urban Background,Central Scotland,Glasgow Urban Area,Glasgow City,55.86041,-4.24596,2005,2011
+GLA3,Glasgow Centre,Urban Background,Central Scotland,Glasgow Urban Area,Glasgow City,55.85773,-4.25516,2005,2012
+GLA4,Glasgow Kerbside,Urban Traffic,Central Scotland,Glasgow Urban Area,Glasgow City,55.85894,-4.25912,2005,2025
+GLAZ,Glazebury,Rural Background,North West & Merseyside,,Salford,53.46008,-2.47206,2005,2025
+GLKP,Glasgow Townhead,Urban Background,Central Scotland,Glasgow Urban Area,Glasgow City,55.86578,-4.24363,2013,2025
+GLOT,Gloucester Tredworth,Urban Background,South West,,Gloucester,51.84967,-2.235,2025,2025
+GRA2,Grangemouth Moray,Urban Industrial,Central Scotland,,Falkirk,56.01314,-3.71083,2009,2025
+GRAN,Grangemouth,Urban Industrial,Central Scotland,,Falkirk,56.01032,-3.7044,2005,2025
+HAR,Harwell,Rural Background,South East,,Vale of White Horse,51.57108,-1.32528,2005,2015
+HARW,Harrogate Woodlands,Urban Background,Yorkshire & Humberside,,Harrogate,53.99371,-1.51101,2025,2025
+HG1,Haringey Roadside,Urban Traffic,Greater London,Greater London Urban Area,Haringey,51.5993,-0.06822,2005,2025
+HG2,London Haringey,Urban Background,Greater London,Greater London Urban Area,Haringey,51.58603,-0.12649,2005,2012
+HG4,London Haringey Priory Park South,Urban Background,Greater London,Greater London Urban Area,Haringey,51.58413,-0.12525,2012,2025
+HIL,London Hillingdon,Urban Background,Greater London,Greater London Urban Area,Hillingdon,51.49633,-0.46086,2005,2025
+HK4,London Hackney,Urban Background,Greater London,Greater London Urban Area,Hackney,51.55877,-0.05659,2005,2007
+HM,High Muffles,Rural Background,Yorkshire & Humberside,,Ryedale,54.3345,-0.80882,2005,2025
+HONI,Honiton,Urban Background,South West,,East Devon,50.79229,-3.1967,2012,2025
+HOPE,Stanford-le-Hope Roadside,Urban Traffic,Eastern,,Thurrock,51.51817,0.43955,2008,2025
+HORE,Horley,Suburban Industrial,South East,,Reigate and Banstead,51.16586,-0.16773,2007,2025
+HORS,London Westminster,Urban Background,Greater London,Greater London Urban Area,Westminster,51.49467,-0.13193,2005,2025
+HOVE,Hove Roadside,Urban Traffic,South East,Brighton/Worthing/Littlehampton,Brighton and Hove,50.82778,-0.17029,2005,2007
+HP1,London Honor Oak Park,Urban Background,Greater London,Greater London Urban Area,Lewisham,51.44967,-0.03742,2019,2025
+HR3,London Harrow Stanmore,Urban Background,Greater London,Greater London Urban Area,Harrow,51.61733,-0.29878,2008,2017
+HRL,London Harlington,Urban Industrial,Greater London,Greater London Urban Area,Hillingdon,51.48879,-0.44161,2005,2025
+HSAW,Hartlepool St Abbs Walk,Urban Background,North East,,Hartlepool,54.68324,-1.20384,2017,2025
+HUL2,Hull Freetown,Urban Background,Yorkshire & Humberside,Kingston upon Hull,"Kingston upon Hull, City of",53.74878,-0.34122,2005,2025
+HULR,Hull Holderness Road,Urban Traffic,Yorkshire & Humberside,Kingston upon Hull,"Kingston upon Hull, City of",53.75901,-0.30568,2015,2025
+IMGM,Immingham Woodlands Avenue,Urban Background,Yorkshire & Humberside,,North East Lincolnshire,53.61924,-0.21332,2017,2025
+INV2,Inverness,Urban Traffic,Highland,,Highland,57.48131,-4.24145,2005,2025
+KC1,London N. Kensington,Urban Background,Greater London,Greater London Urban Area,Kensington and Chelsea,51.52105,-0.21342,2005,2025
+KIEW,Kielder Water,Rural Background,North East,,Northumberland,55.18158,-2.45317,2024,2025
+LB,Ladybower,Rural Background,East Midlands,,High Peak,53.40337,-1.75201,2005,2025
+LEAM,Leamington Spa,Urban Background,West Midlands,,Warwick,52.28881,-1.53312,2005,2025
+LEAR,Leamington Spa Rugby Road,Urban Traffic,West Midlands,,Warwick,52.29488,-1.54291,2012,2025
+LECU,Leicester University,Urban Background,East Midlands,Leicester Urban Area,Leicester,52.6199,-1.12718,2013,2025
+LED6,Leeds Headingley Kerbside,Urban Traffic,Yorkshire & Humberside,West Yorkshire Urban Area,Leeds,53.81997,-1.57636,2008,2025
+LEED,Leeds Centre,Urban Background,Yorkshire & Humberside,West Yorkshire Urban Area,Leeds,53.80378,-1.54647,2005,2025
+LEIC,Leicester Centre,Urban Background,East Midlands,Leicester Urban Area,Leicester,52.63135,-1.13301,2005,2013
+LEIR,Leicester A594 Roadside,Urban Traffic,East Midlands,Leicester Urban Area,Leicester,52.63874,-1.12427,2015,2025
+LEOM,Leominster,Suburban Background,West Midlands,,"Herefordshire, County of",52.22159,-2.73684,2005,2025
+LERW,Lerwick,Rural Background,Highland,,Shetland Islands,60.13922,-1.18532,2005,2025
+LH,Lullington Heath,Rural Background,South East,,Wealden,50.7937,0.18125,2005,2025
+LIN3,Lincoln Canwick Road,Urban Traffic,East Midlands,,Lincoln,53.22143,-0.5342,2011,2025
+LN,Lough Navar,Rural Background,Northern Ireland,,Fermanagh and Omagh,54.43951,-7.90033,2005,2025
+LOFS,London Farringdon Street,Urban Traffic,Greater London,Greater London Urban Area,City of London,51.51474,-0.10452,2025,2025
+LON6,London Eltham,Suburban Background,Greater London,Greater London Urban Area,Greenwich,51.45258,0.07077,2005,2023
+LONM,London Norbury Manor School,Urban Background,Greater London,Greater London Urban Area,Croydon,51.41004,-0.12748,2025,2025
+LOTA,Loughborough Thorpe Acre,Urban Background,East Midlands,,Charnwood,52.78036,-1.22766,2025,2025
+LUTR,Luton A505 Roadside,Urban Traffic,Eastern,,Luton,51.89229,-0.46211,2015,2025
+LV6,Liverpool Queen's Drive Roadside,Urban Traffic,North West & Merseyside,Liverpool Urban Area,Liverpool,53.44694,-2.9625,2008,2016
+LVP,Liverpool Speke,Urban Industrial,North West & Merseyside,Liverpool Urban Area,Liverpool,53.34633,-2.84433,2005,2025
+LVPT,Liverpool Thirlmere Park,Urban Background,North West & Merseyside,Liverpool Urban Area,Liverpool,53.42422,-2.96099,2025,2025
+LW1,London Lewisham,Urban Background,Greater London,Greater London Urban Area,Lewisham,51.44541,-0.02014,2005,2007
+MACK,Charlton Mackrell,Rural Background,South West,,South Somerset,51.05625,-2.68345,2008,2025
+MAHG,Manchester Sharston,Suburban Industrial,North West & Merseyside,Greater Manchester Urban Area,Manchester,53.37172,-2.23892,2016,2025
+MAID,Maidstone Upper Stone Street,Urban Traffic,South East,,Maidstone,51.26852,0.52635,2024,2025
+MALA,Mansfield Ladybrook,Urban Background,East Midlands,,Mansfield,53.1453,-1.2083,2024,2025
+MAN,Manchester Town Hall,Urban Background,North West & Merseyside,Greater Manchester Urban Area,Manchester,53.4785,-2.2448,2005,2007
+MAN3,Manchester Piccadilly,Urban Background,North West & Merseyside,Greater Manchester Urban Area,Manchester,53.48152,-2.23788,2005,2025
+MAN4,Manchester South,Suburban Industrial,North West & Merseyside,Greater Manchester Urban Area,Manchester,53.36903,-2.24328,2005,2016
+MH,Mace Head,Rural Background,West Ireland,,,53.32644,-9.90392,2005,2025
+MID,Middlesbrough,Urban Background,North East,Teesside Urban Area,Middlesbrough,54.5693,-1.22087,2005,2025
+MIMW,Middlewich St Michael's Way,Urban Traffic,North West & Merseyside,,Cheshire East,53.19402,-2.44795,2024,2025
+MKCC,Milton Keynes Civic Centre,Urban Background,South East,,Milton Keynes,52.04408,-0.76101,2023,2025
+MKTH,Market Harborough,Rural Background,East Midlands,,Harborough,52.55444,-0.77222,2005,2019
+MOLD,Mold,Suburban Background,North Wales,,Flintshire,53.16231,-3.14489,2009,2013
+MY1,London Marylebone Road,Urban Traffic,Greater London,Greater London Urban Area,Westminster,51.52253,-0.15461,2005,2025
+NCA3,Newcastle Cradlewell Roadside,Urban Traffic,North East,Tyneside,Newcastle upon Tyne,54.9864,-1.59536,2008,2025
+NEWC,Newcastle Centre,Urban Background,North East,Tyneside,Newcastle upon Tyne,54.97825,-1.61053,2005,2025
+NO10,Norwich Forum Roadside,Urban Traffic,Eastern,,Norwich,52.62817,1.29171,2005,2007
+NO12,Norwich Lakenfields,Urban Background,Eastern,,Norwich,52.61482,1.30269,2009,2025
+NOR1,Norwich Roadside,Urban Traffic,Eastern,,Norwich,52.622,1.29906,2005,2005
+NOR2,Norwich Centre,Urban Background,Eastern,,Norwich,52.63203,1.29502,2005,2008
+NOTB,Nottingham Bilborough,Urban Background,East Midlands,Nottingham Urban Area,Nottingham,52.9691,-1.23011,2025,2025
+NOTK,Nottingham Kenmore Gardens,Urban Background,East Midlands,Nottingham Urban Area,Nottingham,52.95944,-1.13865,2024,2025
+NOTT,Nottingham Centre,Urban Background,East Midlands,Nottingham Urban Area,Nottingham,52.95473,-1.14645,2005,2024
+NPT3,Newport,Urban Background,South Wales,,Newport,51.6012,-2.97728,2008,2025
+NTN3,Northampton Kingsthorpe,Urban Background,East Midlands,,Northampton,52.27189,-0.8799,2012,2017
+NTN4,Northampton Spring Park,Urban Background,East Midlands,,Northampton,52.27226,-0.9166,2017,2025
+NTON,Northampton,Urban Background,East Midlands,,Northampton,52.27349,-0.88593,2005,2012
+NWBV,Nottingham Western Boulevard,Urban Traffic,East Midlands,Nottingham Urban Area,Nottingham,52.96938,-1.18885,2016,2025
+OSY,St Osyth,Rural Background,Eastern,,Tendring,51.77787,1.04901,2005,2025
+OX,Oxford Centre Roadside,Urban Traffic,South East,,Oxford,51.75174,-1.25746,2005,2025
+OX8,Oxford St Ebbes,Urban Background,South East,,Oxford,51.74481,-1.26028,2008,2025
+PEEB,Peebles,Urban Background,Scottish Borders,,Scottish Borders,55.65747,-3.19653,2009,2025
+PEGE,Peterborough Garton End,Urban Background,Eastern,,Peterborough,52.59401,-0.24894,2024,2025
+PEGR,Perth Glasgow Road,Urban Traffic,North East Scotland,,Perth and Kinross,56.38824,-3.47806,2025,2025
+PEMB,Narberth,Rural Background,South Wales,,Pembrokeshire,51.78262,-4.69237,2005,2025
+PLYM,Plymouth Centre,Urban Background,South West,,Plymouth,50.37167,-4.14236,2005,2025
+PLYR,Plymouth Tavistock Road,Urban Traffic,South West,,Plymouth,50.41106,-4.13029,2017,2025
+PMTH,Portsmouth,Urban Background,South East,Portsmouth Urban Area,Portsmouth,50.82881,-1.06858,2005,2025
+POAR,Portsmouth Anglesea Road,Urban Traffic,South East,Portsmouth Urban Area,Portsmouth,50.79834,-1.09556,2018,2025
+PRES,Preston,Urban Background,North West & Merseyside,Preston Urban Area,Preston,53.76559,-2.68035,2005,2025
+PT,Port Talbot,Urban Industrial,South Wales,Swansea Urban Area,Neath Port Talbot,51.5798,-3.76169,2005,2007
+PT4,Port Talbot Margam,Urban Industrial,South Wales,Swansea Urban Area,Neath Port Talbot,51.58395,-3.77082,2007,2025
+REA1,Reading New Town,Urban Background,South East,Reading/Wokingham Urban Area,Reading,51.45309,-0.94407,2005,2025
+REA5,Reading London Road,Urban Traffic,South East,Reading/Wokingham Urban Area,Reading,51.4549,-0.94038,2016,2025
+REDC,Redcar,Suburban Background,North East,Teesside Urban Area,Redcar and Cleveland,54.61074,-1.0733,2005,2007
+ROCH,Rochester Stoke,Rural Background,South East,,Medway,51.45617,0.63489,2005,2025
+ROED,Rotherham East Dene,Urban Background,Yorkshire & Humberside,Sheffield Urban Area,Rotherham,53.43625,-1.32387,2024,2025
+ROTH,Rotherham Centre,Urban Background,Yorkshire & Humberside,Sheffield Urban Area,Rotherham,53.43186,-1.35444,2005,2007
+RRKL,Reading Rose Kiln Lane,Urban Traffic,South East,Reading/Wokingham Urban Area,Reading,51.4459,-0.97608,2024,2025
+SA33,Southampton A33,Urban Traffic,South East,Southampton Urban Area,Southampton,50.92026,-1.46348,2016,2025
+SALT,Saltash Roadside,Urban Traffic,South West,,Cornwall,50.4131,-4.2303,2008,2010
+SASH,Saltash Callington Road,Urban Traffic,South West,,Cornwall,50.41146,-4.22768,2013,2025
+SCN2,Scunthorpe Town,Urban Industrial,Yorkshire & Humberside,,North Lincolnshire,53.58634,-0.63681,2005,2025
+SDY,Sandy Roadside,Urban Traffic,Eastern,,Central Bedfordshire,52.13242,-0.30031,2008,2025
+SEND,Southend-on-Sea,Urban Background,Eastern,Southend Urban Area,Southend-on-Sea,51.54417,0.67833,2005,2025
+SHBR,Sheffield Barnsley Road,Urban Traffic,Yorkshire & Humberside,Sheffield Urban Area,Sheffield,53.40495,-1.45582,2016,2025
+SHDG,Sheffield Devonshire Green,Urban Background,Yorkshire & Humberside,Sheffield Urban Area,Sheffield,53.37862,-1.4781,2013,2025
+SHE,Sheffield Tinsley,Urban Industrial,Yorkshire & Humberside,Sheffield Urban Area,Sheffield,53.41058,-1.39614,2005,2025
+SHE2,Sheffield Centre,Urban Background,Yorkshire & Humberside,Sheffield Urban Area,Sheffield,53.37772,-1.47331,2005,2013
+SHLW,St Helens Linkway,Urban Traffic,North West & Merseyside,Liverpool Urban Area,St. Helens,53.45183,-2.74213,2016,2025
+SHUN,Shrewsbury Underdale,Urban Background,West Midlands,,Shropshire,52.71508,-2.72683,2024,2025
+SIB,Sibton,Rural Background,Eastern,,,52.2944,1.4635,2005,2025
+SK1,London Southwark,Urban Background,Greater London,Greater London Urban Area,Southwark,51.49055,-0.09667,2005,2007
+SK2,Southwark Roadside,Urban Traffic,Greater London,Greater London Urban Area,Southwark,51.48199,-0.0623,2005,2006
+SK5,Southwark A2 Old Kent Road,Urban Traffic,Greater London,Greater London Urban Area,Southwark,51.4805,-0.05955,2011,2025
+SLOW,Slough Windmill Bath Road,Urban Traffic,South East,,Slough,51.51223,-0.61039,2025,2025
+SOM,Somerton,Rural Background,South West,,South Somerset,51.03572,-2.73525,2005,2008
+SOTR,Stockton-on-Tees A1305 Roadside,Urban Traffic,North East,Teesside Urban Area,Stockton-on-Tees,54.56582,-1.3159,2015,2025
+SOUS,Southend Shoeburyness,Urban Background,Eastern,Southend Urban Area,Southend-on-Sea,51.53784,0.79258,2025,2025
+SOUT,Southampton Centre,Urban Background,South East,Southampton Urban Area,Southampton,50.90817,-1.39576,2005,2025
+STK4,Stockport Shaw Heath,Urban Background,North West & Merseyside,Greater Manchester Urban Area,Stockport,53.40306,-2.16111,2005,2007
+STKR,Stoke-on-Trent A50 Roadside,Urban Traffic,West Midlands,The Potteries,Stoke on Trent,52.98044,-2.1119,2015,2025
+STOK,Stoke-on-Trent Centre,Urban Background,West Midlands,The Potteries,Stoke on Trent,53.02821,-2.17513,2005,2025
+STOR,Storrington Roadside,Urban Traffic,South East,,Horsham,50.91693,-0.44955,2009,2025
+SUN2,Sunderland Silksworth,Urban Background,North East,,Sunderland,54.88361,-1.40688,2005,2025
+SUNR,Sunderland Wessington Way,Urban Traffic,North East,,Sunderland,54.91839,-1.40839,2015,2025
+SV,Strathvaich,Rural Background,Highland,,Highland,57.73446,-4.77658,2005,2025
+SWA1,Swansea Roadside,Urban Traffic,South Wales,Swansea Urban Area,Swansea,51.6327,-3.94737,2006,2025
+SWAN,Swansea,Urban Background,South Wales,Swansea Urban Area,Swansea,51.62114,-3.94333,2005,2006
+SWHO,Swindon Walcot,Urban Background,South West,,Swindon,51.55806,-1.76568,2018,2025
+TALL,Tallington,Rural Background,East Midlands,,South Kesteven,52.65631,-0.381,2023,2025
+TAMM,Tameside A635 Manchester Road,Urban Traffic,North West & Merseyside,Greater Manchester Urban Area,Tameside,53.48244,-2.11391,2025,2025
+TDHD,Telford Hollinswood,Urban Background,West Midlands,,Telford and Wrekin,52.67347,-2.43669,2017,2025
+TED,London Teddington,Urban Background,Greater London,Greater London Urban Area,Richmond,51.42099,-0.33965,2005,2016
+TED2,London Teddington Bushy Park,Urban Background,Greater London,Greater London Urban Area,Richmond,51.42529,-0.34561,2013,2025
+TH2,Tower Hamlets Roadside,Urban Traffic,Greater London,Greater London Urban Area,Tower Hamlets,51.52253,-0.04216,2005,2025
+THUR,Thurrock,Urban Background,Eastern,,Thurrock,51.47707,0.31797,2005,2025
+TOFT,Toft Newton,Rural Background,East Midlands,,West Lindsey,53.37413,-0.44979,2023,2025
+TRAN,Wirral Tranmere,Urban Background,North West & Merseyside,Birkenhead Urban Area,Wirral,53.37287,-3.02272,2005,2025
+WA2,London Wandsworth,Urban Background,Greater London,Greater London Urban Area,Wandsworth,51.45696,-0.19116,2005,2007
+WAKA,Wakefield Alverthorpe,Urban Background,Yorkshire & Humberside,West Yorkshire Urban Area,Wakefield,53.68736,-1.52221,2025,2025
+WAL,Walsall Alumwell,Urban Background,West Midlands,West Midlands Urban Area,Walsall,52.58167,-2.01048,2005,2007
+WAL2,Walsall Willenhall,Urban Background,West Midlands,West Midlands Urban Area,Walsall,52.60821,-2.03314,2005,2010
+WAL4,Walsall Woodlands,Urban Background,West Midlands,West Midlands Urban Area,Walsall,52.60564,-2.03037,2012,2025
+WALD,Walsall Caldmore,Urban Background,West Midlands,West Midlands Urban Area,Walsall,52.57403,-1.9838,2025,2025
+WAR,Warrington,Urban Background,North West & Merseyside,,Warrington,53.38922,-2.61559,2008,2025
+WBKP,West Bromwich Kenrick Park,Urban Background,West Midlands,West Midlands Urban Area,Sandwell,52.50834,-1.98607,2019,2025
+WBRO,Sandwell West Bromwich,Urban Background,West Midlands,West Midlands Urban Area,Sandwell,52.52062,-1.99556,2005,2011
+WEYB,Weybourne,Rural Background,Eastern,,North Norfolk,52.95049,1.12202,2005,2025
+WFEN,Wicken Fen,Rural Background,Eastern,,East Cambridgeshire,52.2985,0.29092,2005,2025
+WIG5,Wigan Centre,Urban Background,North West & Merseyside,,Wigan,53.54914,-2.63814,2005,2025
+WL,West London,Urban Background,Greater London,Greater London Urban Area,Kensington and Chelsea,51.4938,-0.20036,2005,2007
+WOEA,Worthing East Ten Acres,Urban Background,South East,Brighton/Worthing/Littlehampton,Worthing,50.81729,-0.35327,2024,2025
+WOLV,Wolverhampton Centre,Urban Background,West Midlands,West Midlands Urban Area,Wolverhampton,52.58818,-2.12901,2005,2007
+WORT,Worcester Tolladine,Urban Background,West Midlands,,Worcester,52.20936,-2.18056,2025,2025
+WREX,Wrexham,Urban Traffic,North Wales,,Wrexham,53.04228,-3.00283,2005,2025
+WSMR,Widnes Milton Road,Urban Traffic,North West & Merseyside,,Halton,53.36539,-2.73168,2015,2025
+WTHG,Worthing A27 Roadside,Urban Traffic,South East,Brighton/Worthing/Littlehampton,Worthing,50.83295,-0.37992,2016,2025
+YARM,Stockton-on-Tees Yarm,Urban Traffic,North East,,Stockton-on-Tees,54.50918,-1.35432,2005,2008
+YK10,York Bootham,Urban Background,Yorkshire & Humberside,,York,53.96751,-1.08651,2008,2025
+YK11,York Fishergate,Urban Traffic,Yorkshire & Humberside,,York,53.95189,-1.07586,2008,2025
+YW,Yarner Wood,Rural Background,South West,,Teignbridge,50.5976,-3.71651,2005,2025

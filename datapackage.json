@@ -1,0 +1,317 @@
+{
+  "name": "uk-air-quality-by-site",
+  "title": "UK air pollution by monitoring site, 2005–2025",
+  "description": "Nitrogen dioxide on London's Marylebone Road, the most polluted site in the UK's national network in 2018, has fallen by almost two-thirds since then and is now below the legal limit. Annual average nitrogen dioxide, fine particles (PM2.5), PM10 and ozone at every site in the national monitoring network (AURN), 2005–2025, from DEFRA.",
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0. © Crown 2026 copyright Defra via uk-air.defra.gov.uk, licenced under the Open Government Licence (OGL).",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "DEFRA UK-AIR, AURN annual summary statistics (openair R data files summary_annual_AURN_<year>.rds)",
+      "path": "https://uk-air.defra.gov.uk/openair/R_data/"
+    },
+    {
+      "title": "DEFRA UK-AIR, AURN site metadata (AURN_metadata.RData)",
+      "path": "https://uk-air.defra.gov.uk/openair/R_data/AURN_metadata.RData"
+    },
+    {
+      "title": "DEFRA UK-AIR data and licensing information",
+      "path": "https://uk-air.defra.gov.uk/data/"
+    }
+  ],
+  "status": "structured",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/site-annual-means.csv",
+      "name": "site-annual-means",
+      "title": "Annual mean nitrogen dioxide, PM2.5, PM10 and ozone by monitoring site and year, UK, 2005–2025",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "site_code",
+            "type": "string",
+            "description": "DEFRA AURN site code (see sites.csv)."
+          },
+          {
+            "name": "site_name",
+            "type": "string",
+            "description": "Site name."
+          },
+          {
+            "name": "location_type",
+            "type": "string",
+            "description": "DEFRA site classification: Urban Traffic (roadside or kerbside), Urban Background, Suburban Background, Rural Background, Urban Industrial or Suburban Industrial."
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "Air quality reporting zone; 'Greater London' for London sites."
+          },
+          {
+            "name": "no2_mean",
+            "type": "number",
+            "unit": "µg/m³",
+            "description": "Annual mean concentration of nitrogen dioxide, as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+          },
+          {
+            "name": "no2_capture",
+            "type": "number",
+            "unit": "percent",
+            "description": "Share of the year's hours with valid nitrogen dioxide measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+          },
+          {
+            "name": "pm25_mean",
+            "type": "number",
+            "unit": "µg/m³",
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+          },
+          {
+            "name": "pm25_capture",
+            "type": "number",
+            "unit": "percent",
+            "description": "Share of the year's hours with valid fine particulate matter (PM2.5) measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+          },
+          {
+            "name": "pm10_mean",
+            "type": "number",
+            "unit": "µg/m³",
+            "description": "Annual mean concentration of particulate matter (PM10), as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+          },
+          {
+            "name": "pm10_capture",
+            "type": "number",
+            "unit": "percent",
+            "description": "Share of the year's hours with valid particulate matter (PM10) measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+          },
+          {
+            "name": "o3_mean",
+            "type": "number",
+            "unit": "µg/m³",
+            "description": "Annual mean concentration of ozone, as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+          },
+          {
+            "name": "o3_capture",
+            "type": "number",
+            "unit": "percent",
+            "description": "Share of the year's hours with valid ozone measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+          }
+        ],
+        "primaryKey": [
+          "year",
+          "site_code"
+        ]
+      }
+    },
+    {
+      "path": "data/sites.csv",
+      "name": "sites",
+      "title": "AURN monitoring sites: type, zone, local authority and location",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "site_code",
+            "type": "string",
+            "description": "DEFRA AURN site code."
+          },
+          {
+            "name": "site_name",
+            "type": "string",
+            "description": "Site name."
+          },
+          {
+            "name": "location_type",
+            "type": "string",
+            "description": "DEFRA site classification (see site-annual-means)."
+          },
+          {
+            "name": "zone",
+            "type": "string",
+            "description": "Air quality reporting zone."
+          },
+          {
+            "name": "agglomeration",
+            "type": "string",
+            "description": "Urban agglomeration, where the site is in one (e.g. Greater London Urban Area)."
+          },
+          {
+            "name": "local_authority",
+            "type": "string",
+            "description": "Local authority the site is in."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude (WGS84)."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude (WGS84)."
+          },
+          {
+            "name": "first_year",
+            "type": "year",
+            "description": "First year in this dataset with a value for any of the four pollutants (2005 at the earliest)."
+          },
+          {
+            "name": "last_year",
+            "type": "year",
+            "description": "Last year in this dataset with a value for any of the four pollutants."
+          }
+        ],
+        "primaryKey": [
+          "site_code"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "marylebone-road-no2",
+      "title": "Nitrogen dioxide on London's Marylebone Road has fallen by almost two-thirds since 2018",
+      "description": "Annual mean nitrogen dioxide at London Marylebone Road, µg/m³. The legal limit for the annual mean is 40. London's Ultra Low Emission Zone started in central London in April 2019.",
+      "resources": [
+        "site-annual-means"
+      ],
+      "specType": "plot",
+      "spec": {
+        "height": 380,
+        "marginLeft": 50,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "domain": [
+            0,
+            125
+          ],
+          "label": "Nitrogen dioxide, annual mean (µg/m³)"
+        },
+        "marks": [
+          {
+            "type": "ruleY",
+            "staticData": [
+              {
+                "y": 40
+              }
+            ],
+            "y": "y",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2005,
+                "no2_mean": 40,
+                "label": "Legal limit 40"
+              }
+            ],
+            "x": "year",
+            "y": "no2_mean",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dy": -8
+          },
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2019
+              }
+            ],
+            "x": "year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2019,
+                "no2_mean": 118,
+                "label": "ULEZ starts, April 2019"
+              }
+            ],
+            "x": "year",
+            "y": "no2_mean",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 6
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "no2_mean",
+            "filter": [
+              {
+                "field": "site_code",
+                "eq": "MY1"
+              }
+            ],
+            "stroke": "#111827",
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2018,
+                "no2_mean": 84.7,
+                "label": "2018: 85"
+              }
+            ],
+            "x": "year",
+            "y": "no2_mean",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dx": -6
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "no2_mean": 30.6,
+                "label": "2025: 31"
+              }
+            ],
+            "x": "year",
+            "y": "no2_mean",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "end",
+            "dy": -10
+          }
+        ]
+      }
+    }
+  ]
+}
