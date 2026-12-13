@@ -1,7 +1,7 @@
 {
   "name": "uk-air-quality-by-site",
   "title": "UK air pollution by monitoring site, 2005–2025",
-  "description": "Nitrogen dioxide on London's Marylebone Road, the most polluted site in the UK's national network in 2018, has fallen by almost two-thirds since then and is now below the legal limit. Annual average nitrogen dioxide, fine particles (PM2.5), PM10 and ozone at every site in the national monitoring network (AURN), 2005–2025, from DEFRA.",
+  "description": "Nitrogen dioxide on London's Marylebone Road, the site with the highest annual average in the UK's national network in 2018, has fallen by almost two-thirds since then and is now below the legal limit. Annual average nitrogen dioxide, fine particles (PM2.5), PM10 and ozone at every site in the national monitoring network (AURN), 2005–2025, from DEFRA.",
   "licenses": [
     {
       "name": "OGL-UK-3.0",
@@ -67,49 +67,49 @@
             "name": "no2_mean",
             "type": "number",
             "unit": "µg/m³",
-            "description": "Annual mean concentration of nitrogen dioxide, as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+            "description": "Annual mean concentration of nitrogen dioxide, as DEFRA publishes it, rounded to one decimal place. Empty where DEFRA supplies no mean (not monitored, or no valid measurements)."
           },
           {
             "name": "no2_capture",
             "type": "number",
             "unit": "percent",
-            "description": "Share of the year's hours with valid nitrogen dioxide measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+            "description": "Share of the year's hours with valid nitrogen dioxide measurements. DEFRA uses a 75% threshold for its indicator statistics; means below it are kept as published."
           },
           {
             "name": "pm25_mean",
             "type": "number",
             "unit": "µg/m³",
-            "description": "Annual mean concentration of fine particulate matter (PM2.5), as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+            "description": "Annual mean concentration of fine particulate matter (PM2.5), as DEFRA publishes it, rounded to one decimal place. Empty where DEFRA supplies no mean (not monitored, or no valid measurements)."
           },
           {
             "name": "pm25_capture",
             "type": "number",
             "unit": "percent",
-            "description": "Share of the year's hours with valid fine particulate matter (PM2.5) measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+            "description": "Share of the year's hours with valid fine particulate matter (PM2.5) measurements. DEFRA uses a 75% threshold for its indicator statistics; means below it are kept as published."
           },
           {
             "name": "pm10_mean",
             "type": "number",
             "unit": "µg/m³",
-            "description": "Annual mean concentration of particulate matter (PM10), as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+            "description": "Annual mean concentration of particulate matter (PM10), as DEFRA publishes it, rounded to one decimal place. Empty where DEFRA supplies no mean (not monitored, or no valid measurements)."
           },
           {
             "name": "pm10_capture",
             "type": "number",
             "unit": "percent",
-            "description": "Share of the year's hours with valid particulate matter (PM10) measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+            "description": "Share of the year's hours with valid particulate matter (PM10) measurements. DEFRA uses a 75% threshold for its indicator statistics; means below it are kept as published."
           },
           {
             "name": "o3_mean",
             "type": "number",
             "unit": "µg/m³",
-            "description": "Annual mean concentration of ozone, as DEFRA publishes it, rounded to one decimal place. Empty where the site does not measure it that year."
+            "description": "Annual mean concentration of ozone, as DEFRA publishes it, rounded to one decimal place. Empty where DEFRA supplies no mean (not monitored, or no valid measurements)."
           },
           {
             "name": "o3_capture",
             "type": "number",
             "unit": "percent",
-            "description": "Share of the year's hours with valid ozone measurements. DEFRA treats an annual mean as valid at 75% or more (90% for compliance assessment); below that, use with care."
+            "description": "Share of the year's hours with valid ozone measurements. DEFRA uses a 75% threshold for its indicator statistics; means below it are kept as published."
           }
         ],
         "primaryKey": [
@@ -188,7 +188,7 @@
     {
       "name": "marylebone-road-no2",
       "title": "Nitrogen dioxide on London's Marylebone Road has fallen by almost two-thirds since 2018",
-      "description": "Annual mean nitrogen dioxide at London Marylebone Road, µg/m³. The legal limit for the annual mean is 40. London's Ultra Low Emission Zone started in central London in April 2019.",
+      "description": "Annual mean nitrogen dioxide at London Marylebone Road, µg/m³. The legal limit for the annual mean is 40. London's Ultra Low Emission Zone started in central London on 8 April 2019; Marylebone Road is on its boundary, just outside. The chart does not isolate the zone's effect.",
       "resources": [
         "site-annual-means"
       ],
